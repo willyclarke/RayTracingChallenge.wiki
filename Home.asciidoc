@@ -8,3 +8,5 @@ Chapters 1 and 2 have been implemented and most tests have been completed.
 
 Chapter 3 is the implementation of Matrices, which is next.
 
+So; skipping ahead, all chapters up until and including Ch11 is complete as of 2022/07/25.
+
